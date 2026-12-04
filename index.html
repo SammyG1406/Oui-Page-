@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oui: move more, eat for less</title>
+  <meta name="description" content="Oui rewards your runs, walks and workouts with discounts at local restaurants and cafes. Join the waitlist." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%237c3aed'/><text x='50' y='72' font-size='64' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold' transform='rotate(180 50 50)'>i</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo" aria-label="Oui home">O<span class="u">u</span><span class="flip-i" aria-hidden="true">i</span></a>
+      <nav class="nav-links">
+        <a href="#how">How it works</a>
+        <a href="#venues">For venues</a>
+        <a href="#faq">FAQ</a>
+        <a href="#waitlist" class="btn btn-small">Join the waitlist</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="pill">Coming soon · Join the waitlist</span>
+          <h1>Sweat a little.<br /><span class="hl">Save a little.</span></h1>
+          <p class="lead">
+            Go for a run, a walk or a workout. Oui checks your activity, then gives you discounts
+            at local restaurants and cafes. You've earned that brunch.
+          </p>
+          <div class="hero-ctas">
+            <a href="#waitlist" class="btn" data-pick="fitness">I'm a fitness fanatic</a>
+            <a href="#waitlist" class="btn btn-ghost" data-pick="venue">I run a restaurant / cafe</a>
+          </div>
+          <p class="micro">Free to join. No spam, just a heads-up when we launch near you.</p>
+        </div>
+
+        <!-- Phone mock -->
+        <div class="hero-art" aria-hidden="true">
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="ps-head">
+                <span class="ps-logo">O<span class="u">u</span><span class="flip-i">i</span></span>
+                <span class="ps-avatar">🙂</span>
+              </div>
+              <div class="ps-card ps-activity">
+                <div class="ps-label">Today's activity</div>
+                <div class="ps-big">5.2 km run</div>
+                <div class="ps-verified"><span class="tick">✓</span> Verified with your tracker</div>
+                <div class="ps-bar"><span style="width: 100%"></span></div>
+              </div>
+              <div class="ps-card ps-reward">
+                <div class="ps-label">Reward unlocked</div>
+                <div class="ps-reward-row">
+                  <span class="ps-emoji">🥑</span>
+                  <div>
+                    <div class="ps-venue">The Corner Cafe</div>
+                    <div class="ps-off">15% off your order</div>
+                  </div>
+                </div>
+                <div class="ps-btn">Show code</div>
+              </div>
+              <div class="ps-chips">
+                <span>🏃 Run</span><span>🚶 Walk</span><span>💪 Workout</span>
+              </div>
+            </div>
+          </div>
+          <div class="float-tag tag-1">+1 brunch earned</div>
+          <div class="float-tag tag-2">10,000 steps ✓</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section id="how" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">How it works</span>
+          <h2>Three steps from sweaty to sorted</h2>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <div class="step-num">1</div>
+            <div class="step-icon">⌚</div>
+            <h3>Connect your tracker</h3>
+            <p>Link Fitbit, Apple Health, Garmin, Strava or whatever you already use. Nothing new to wear.</p>
+          </article>
+          <article class="step">
+            <div class="step-num">2</div>
+            <div class="step-icon">🏃</div>
+            <h3>Get moving</h3>
+            <p>Finish a challenge, like a 5 km run, a 30-minute workout or 10,000 steps. We check it automatically.</p>
+          </article>
+          <article class="step">
+            <div class="step-num">3</div>
+            <div class="step-icon">🍽️</div>
+            <h3>Eat for less</h3>
+            <p>Unlock discounts at partner restaurants and cafes nearby. Show your code at the counter.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TWO AUDIENCES ============ -->
+    <section id="venues" class="section section-tint">
+      <div class="container two-col">
+        <article class="aud-card">
+          <span class="aud-tag">For fitness fanatics</span>
+          <h3>Your effort, rewarded</h3>
+          <ul class="checks">
+            <li>Real discounts for exercise you already do</li>
+            <li>Find healthy, local spots near your route</li>
+            <li>Works with the tracker on your wrist</li>
+            <li>Extra motivation to get out the door</li>
+          </ul>
+          <a href="#waitlist" class="btn" data-pick="fitness">Join as a fitness fanatic</a>
+        </article>
+        <article class="aud-card aud-card-alt">
+          <span class="aud-tag">For restaurants &amp; cafes</span>
+          <h3>Fill seats with active locals</h3>
+          <ul class="checks">
+            <li>Reach health-minded customers nearby</li>
+            <li>You choose the discount and when it runs</li>
+            <li>Fill quieter times, like post-run brunch or after-gym lunch</li>
+            <li>No hardware, no setup fees for early partners</li>
+          </ul>
+          <a href="#waitlist" class="btn btn-dark" data-pick="venue">Join as a restaurant / cafe</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ WAITLIST ============ -->
+    <section id="waitlist" class="section">
+      <div class="container narrow">
+        <div class="section-head">
+          <span class="eyebrow">Waitlist</span>
+          <h2>Get in early</h2>
+          <p class="sub">Tell us who you are and we'll let you know when Oui launches near you.</p>
+        </div>
+
+        <div class="form-card">
+          <div class="toggle" role="tablist" aria-label="Sign up as">
+            <button type="button" class="toggle-btn active" role="tab" aria-selected="true" data-target="fitness">
+              <span class="t-emoji">🏃‍♀️</span> Fitness fanatic
+            </button>
+            <button type="button" class="toggle-btn" role="tab" aria-selected="false" data-target="venue">
+              <span class="t-emoji">☕</span> Restaurant / cafe
+            </button>
+            <span class="toggle-slider" aria-hidden="true"></span>
+          </div>
+
+          <!-- ---------- FITNESS FANATIC FORM ---------- -->
+          <form id="form-fitness" class="wl-form active" data-type="fitness" novalidate>
+            <div class="grid">
+              <label class="field">
+                <span>First name *</span>
+                <input type="text" name="first_name" autocomplete="given-name" required />
+              </label>
+              <label class="field">
+                <span>Last name</span>
+                <input type="text" name="last_name" autocomplete="family-name" />
+              </label>
+              <label class="field full">
+                <span>Email *</span>
+                <input type="email" name="email" autocomplete="email" required />
+              </label>
+              <label class="field">
+                <span>Suburb / city *</span>
+                <input type="text" name="suburb" placeholder="e.g. Clayton" required />
+              </label>
+              <label class="field">
+                <span>Postcode</span>
+                <input type="text" name="postcode" inputmode="numeric" maxlength="10" />
+              </label>
+              <label class="field">
+                <span>Age range</span>
+                <select name="age_range">
+                  <option value="">Select…</option>
+                  <option>Under 18</option>
+                  <option>18–24</option>
+                  <option>25–34</option>
+                  <option>35–44</option>
+                  <option>45–54</option>
+                  <option>55+</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>How often do you exercise?</span>
+                <select name="frequency">
+                  <option value="">Select…</option>
+                  <option>Just getting started</option>
+                  <option>1–2 times a week</option>
+                  <option>3–4 times a week</option>
+                  <option>5+ times a week</option>
+                </select>
+              </label>
+            </div>
+
+            <fieldset class="chips-field">
+              <legend>Which tracker(s) do you use? *</legend>
+              <div class="chips">
+                <label class="chip"><input type="checkbox" name="trackers" value="Fitbit" /><span>Fitbit</span></label>
+                <label class="chip"><input type="checkbox" name="trackers" value="Apple Watch / Health" /><span>Apple Watch / Health</span></label>
+                <label class="chip"><input type="checkbox" name="trackers" value="Garmin" /><span>Garmin</span></label>
+                <label class="chip"><input type="checkbox" name="trackers" value="Strava" /><span>Strava</span></label>
+                <label class="chip"><input type="checkbox" name="trackers" value="Google Fit / Health Connect" /><span>Google Fit</span></label>
+                <label class="chip"><input type="checkbox" name="trackers" value="Samsung Health" /><span>Samsung Health</span></label>
+                <label class="chip"><input type="checkbox" name="trackers" value="None yet" /><span>None yet</span></label>
+                <label class="chip"><input type="checkbox" name="trackers" value="Other" /><span>Other</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="chips-field">
+              <legend>What do you like to do?</legend>
+              <div class="chips">
+                <label class="chip"><input type="checkbox" name="activities" value="Running" /><span>🏃 Running</span></label>
+                <label class="chip"><input type="checkbox" name="activities" value="Walking" /><span>🚶 Walking</span></label>
+                <label class="chip"><input type="checkbox" name="activities" value="Gym / workouts" /><span>💪 Gym / workouts</span></label>
+                <label class="chip"><input type="checkbox" name="activities" value="Cycling" /><span>🚴 Cycling</span></label>
+                <label class="chip"><input type="checkbox" name="activities" value="Swimming" /><span>🏊 Swimming</span></label>
+                <label class="chip"><input type="checkbox" name="activities" value="Yoga / pilates" /><span>🧘 Yoga / pilates</span></label>
+                <label class="chip"><input type="checkbox" name="activities" value="Team sports" /><span>⚽ Team sports</span></label>
+              </div>
+            </fieldset>
+
+            <label class="field full">
+              <span>Favourite local spot you'd love to see on Oui? <em>(optional)</em></span>
+              <input type="text" name="favourite_venue" placeholder="Cafe, restaurant, smoothie bar…" />
+            </label>
+
+            <label class="consent">
+              <input type="checkbox" name="consent" value="Yes" required />
+              <span>I'm happy to receive emails about the Oui launch. *</span>
+            </label>
+
+            <!-- honeypot (spam trap), hidden from humans -->
+            <input type="text" name="website_hp" class="hp" tabindex="-1" autocomplete="off" />
+
+            <button type="submit" class="btn btn-block">Join the waitlist</button>
+            <p class="form-msg" role="status" aria-live="polite"></p>
+          </form>
+
+          <!-- ---------- RESTAURANT / CAFE FORM ---------- -->
+          <form id="form-venue" class="wl-form" data-type="venue" novalidate>
+            <div class="grid">
+              <label class="field full">
+                <span>Business name *</span>
+                <input type="text" name="business_name" autocomplete="organization" required />
+              </label>
+              <label class="field">
+                <span>Venue type *</span>
+                <select name="venue_type" required>
+                  <option value="">Select…</option>
+                  <option>Cafe</option>
+                  <option>Restaurant</option>
+                  <option>Juice / smoothie bar</option>
+                  <option>Bakery</option>
+                  <option>Health food / salad bar</option>
+                  <option>Other</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Number of locations</span>
+                <select name="locations">
+                  <option value="">Select…</option>
+                  <option>1</option>
+                  <option>2–5</option>
+                  <option>6–20</option>
+                  <option>20+</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Contact name *</span>
+                <input type="text" name="contact_name" autocomplete="name" required />
+              </label>
+              <label class="field">
+                <span>Your role</span>
+                <select name="role">
+                  <option value="">Select…</option>
+                  <option>Owner</option>
+                  <option>Manager</option>
+                  <option>Marketing</option>
+                  <option>Other</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Email *</span>
+                <input type="email" name="email" autocomplete="email" required />
+              </label>
+              <label class="field">
+                <span>Phone</span>
+                <input type="tel" name="phone" autocomplete="tel" />
+              </label>
+              <label class="field full">
+                <span>Address / suburb *</span>
+                <input type="text" name="address" autocomplete="street-address" placeholder="Street, suburb, postcode" required />
+              </label>
+              <label class="field">
+                <span>Website or Instagram</span>
+                <input type="text" name="website" placeholder="@yourcafe or yourcafe.com" />
+              </label>
+              <label class="field">
+                <span>Discount you'd consider</span>
+                <select name="discount_range">
+                  <option value="">Select…</option>
+                  <option>5–10%</option>
+                  <option>10–15%</option>
+                  <option>15–20%</option>
+                  <option>20%+</option>
+                  <option>Free item / add-on</option>
+                  <option>Not sure yet</option>
+                </select>
+              </label>
+            </div>
+
+            <fieldset class="chips-field">
+              <legend>When would you most like extra customers?</legend>
+              <div class="chips">
+                <label class="chip"><input type="checkbox" name="quiet_times" value="Early morning" /><span>🌅 Early morning</span></label>
+                <label class="chip"><input type="checkbox" name="quiet_times" value="Late morning" /><span>☕ Late morning</span></label>
+                <label class="chip"><input type="checkbox" name="quiet_times" value="Lunch" /><span>🥗 Lunch</span></label>
+                <label class="chip"><input type="checkbox" name="quiet_times" value="Afternoon" /><span>🍰 Afternoon</span></label>
+                <label class="chip"><input type="checkbox" name="quiet_times" value="Dinner" /><span>🍝 Dinner</span></label>
+                <label class="chip"><input type="checkbox" name="quiet_times" value="Weekends" /><span>📅 Weekends</span></label>
+              </div>
+            </fieldset>
+
+            <label class="field full">
+              <span>Anything else we should know? <em>(optional)</em></span>
+              <textarea name="notes" rows="3" placeholder="Menu style, goals, questions…"></textarea>
+            </label>
+
+            <label class="consent">
+              <input type="checkbox" name="consent" value="Yes" required />
+              <span>I'm happy for the Oui team to contact me about partnering. *</span>
+            </label>
+
+            <input type="text" name="website_hp" class="hp" tabindex="-1" autocomplete="off" />
+
+            <button type="submit" class="btn btn-block btn-dark">Register interest</button>
+            <p class="form-msg" role="status" aria-live="polite"></p>
+          </form>
+
+          <!-- Success state -->
+          <div class="success" hidden>
+            <div class="success-icon">🎉</div>
+            <h3>You're on the list!</h3>
+            <p class="success-text">We'll be in touch as soon as Oui launches near you.</p>
+            <button type="button" class="btn btn-ghost" id="another">Sign up someone else</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section id="faq" class="section section-tint">
+      <div class="container narrow">
+        <div class="section-head">
+          <span class="eyebrow">FAQ</span>
+          <h2>Good questions</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>How do you check my activity?</summary>
+            <p>You connect the fitness app or tracker you already use, like Fitbit, Apple Health, Garmin or Strava. Oui reads only the activity you choose to share, such as distance, steps or workout time, to confirm you finished a challenge.</p>
+          </details>
+          <details>
+            <summary>Does it cost anything?</summary>
+            <p>Joining the waitlist is free. Early members and founding venue partners will get launch perks.</p>
+          </details>
+          <details>
+            <summary>Where is Oui launching?</summary>
+            <p>We're starting local and growing from there. Add your suburb to the waitlist so we know where to go first.</p>
+          </details>
+          <details>
+            <summary>I own a cafe. What does it take to join?</summary>
+            <p>Very little. You choose the offer and when it's available. Customers show a code at the counter. No new hardware, and no setup fees for early partners.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#top" class="logo logo-light" aria-label="Oui home">O<span class="u">u</span><span class="flip-i" aria-hidden="true">i</span></a>
+      <p>Move more. Eat well. Pay less.</p>
+      <p class="copy">© <span id="year"></span> Oui. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
